@@ -97,6 +97,15 @@ export default function ButtonAppBar() {
                   </Typography>
                 </Link>
                 <Link
+                  key="blogs"
+                  href="/blogs"
+                  className={pathname=='/blogs' ? 'font-extrabold' : 'text-zinc-300 hover:text-white'}
+                >
+                  <Typography variant="h6" component="div" sx={{ flexGrow: 1 }}>
+                    Blogs
+                  </Typography>
+                </Link>
+                <Link
                   key="rss"
                   href="/rss"
                   className={pathname=='/rss' ? 'font-extrabold' : 'text-zinc-300 hover:text-white'}
